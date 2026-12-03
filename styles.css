@@ -5,7 +5,7 @@ img { max-width: 100%; height: auto; }
 
 /* Your palette. Change the values, then use the variables below. */
 :root {
-  --accent: #9e1616;
+  --accent: #230969;
   --accent-soft: #949aa7;
 }
 
